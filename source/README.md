@@ -10,6 +10,7 @@
 | `tools/` | 빌드·검증 스크립트(Python). 진입점은 `tools/build.py` |
 | `translations/` | `strings.json` 원문 목록(문자열 5,783개, id `s00001`~), `text/b*.json` 한국어 번역 |
 | `art/` | 타이틀 한글 로고(`title_logo_ko.png`), 작은 글자용 8×16 한글 글리프(`blitter_hangul_a.bin` 일반 / `_b.bin` 굵은 글씨, KS X 1001 순서 2,350자 × 64바이트) |
+| `*.ips` | 원본 게임 버그 수정 패치 3종 — 네이버 카페 「한식구」 **볼D모트** 님 제작, 허락을 받아 수록. 빌드 첫 단계에서 원본 ROM 에 적용됩니다 |
 
 ## 빌드 순서 (`tools/build.py`)
 
@@ -39,10 +40,6 @@ id 는 원래 들어 있던 파일에서 고쳐집니다.
 경로는 `source/` 폴더를 프로젝트 루트로 봅니다.
 
 - 원본 일본판 ROM `Battle Network Rockman EXE (Japan).gba` (해시는 저장소 첫 화면 README 의 표 참고)
-- 버그 수정 IPS 3개(같은 폴더):
-  `01. 넘버맨, 아이스맨 이스케이프 가능 버그 수정.ips`,
-  `02. 최종보스전 스킵 버그 수정(2023-08-08 갱신).ips`,
-  `03. 엔딩 직행 버그 수정.ips`
 - `external/` 아래: [TextPet](https://github.com/Prof9/TextPet) 1.0.0, TextPet 플러그인·`exe1.tpi` 인덱스, `xdelta3.exe`
 - 글꼴: 네오둥근모 Pro, 갈무리(Galmuri7 / 9 BDF), 에스코어 드림 7 — 경로는 `tools/fontgen.py`·`tools/bdf.py`·`tools/title_gfx.py` 에 작업 PC 기준으로 적혀 있습니다
 - Python 3, Pillow, keystone-engine(훅 어셈블), capstone(역어셈블 도구)
